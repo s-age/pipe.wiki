@@ -31,6 +31,14 @@ AasF's design is based on three principles: **statelessness**, **external contex
 
 ---
 
+Pipe leverages its stateless, non-interactive mode to achieve fully controlled, **reproducible prompting** locally (it sends a timestamp by default, but you can easily remove it if undesired).  
+This eliminates all sources of variation **except** the inherent non-determinism of the LLM itself and knowledge cutoff changes due to model updates.  
+It follows the very same spirit as **Infrastructure as Code (IaC)** that we benefited from with tools like **Vagrant**, **Chef**, and **Docker** — bringing a world where "the same input always produces the same result, no matter who runs it or when" to the domain of LLM agents.
+
+<img width="1024" alt="Gemini_Generated_Image_w4grzlw4grzlw4gr" src="https://github.com/user-attachments/assets/0dcc0646-08c4-4240-9619-52b706a78b10" />
+
+---
+
 ## 💻 Understanding the Implementation: Why the Prototype Syntax Feels Intuitive
 
 While `pipe` allows building multi-agent setups easily by writing procedures and roles in natural language and running them with the `takt` command, intentionally adopting an **ES5-era prototype-based notation** to embody the concept of AasF helps make the core ideas more intuitive.
