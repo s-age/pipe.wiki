@@ -4,7 +4,7 @@ Traditional chat agents accumulate conversation history while carrying an invisi
 
 The key characteristic of AasF is that, unlike conventional **stateful chat agents**, agents are defined as disposable, stateless "functions" and their state (context) is **managed entirely externally**. This makes it possible to ensure **complete reproducibility of inputs**, if not to make the LLM outputs fully stable.
 
-<img width="1024" height="1024" alt="Gemini_Generated_Image_kdt8vjkdt8vjkdt8" src="https://github.com/user-attachments/assets/be892b0c-e921-4eb2-8caa-b928b8713066" />
+<img width="1024" alt="Gemini_Generated_Image_kdt8vjkdt8vjkdt8" src="https://github.com/user-attachments/assets/be892b0c-e921-4eb2-8caa-b928b8713066" />
 
 ---
 
